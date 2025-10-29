@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Teaser - Premium Headphones</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-content">
+            <div class="logo">🎧 SoundWave</div>
+            <div class="nav-links">
+                <a href="#hero">Home</a>
+                <a href="#features">Features</a>
+                <a href="#showcase">Showcase</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#countdown">Launch</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Parallax Background -->
+    <section id="hero" class="hero-section">
+        <div class="parallax-bg"></div>
+        <div class="hero-content">
+            <h1 class="hero-title fade-in">Premium Wireless</h1>
+            <h2 class="hero-subtitle fade-in-delay">Experience Sound Like Never Before</h2>
+            <p class="hero-description fade-in-delay-2">Immerse yourself in crystal-clear audio with our latest technology</p>
+            <button class="cta-button fade-in-delay-3" onclick="scrollToSection('features')">Discover More</button>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Product Showcase Carousel -->
+    <section id="showcase" class="showcase-section">
+        <h2 class="section-title">Product Showcase</h2>
+        <div class="showcase-container">
+            <div class="carousel-container">
+                <button class="carousel-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+                <div class="carousel-slides">
+                    <div class="carousel-slide active">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&h=600&fit=crop" alt="Headphones 1" loading="lazy">
+                        <div class="slide-caption">
+                            <h3>Studio Quality Sound</h3>
+                            <p>Professional audio engineering for the most demanding listeners</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&h=600&fit=crop" alt="Headphones 2" loading="lazy">
+                        <div class="slide-caption">
+                            <h3>Premium Design</h3>
+                            <p>Crafted with attention to detail using premium materials</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://images.unsplash.com/photo-1545127398-14699f92334b?w=800&h=600&fit=crop" alt="Headphones 3" loading="lazy">
+                        <div class="slide-caption">
+                            <h3>All-Day Comfort</h3>
+                            <p>Ergonomic design with memory foam for extended listening sessions</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next" onclick="changeSlide(1)">&#10095;</button>
+            </div>
+            <div class="carousel-dots">
+                <span class="dot active" onclick="currentSlide(0)"></span>
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+            </div>
+        </div>
+    </section>  
+
+    <!-- Features Section with Scroll Animations -->
+    <section id="features" class="features-section">
+        <h2 class="section-title">Why Choose SoundWave?</h2>
+        <p class="section-subtitle">Experience audio excellence with cutting-edge technology</p>
+        
+        <div class="features-grid">
+            <div class="feature-card reveal" data-index="0">
+                <div class="feature-number">01</div>
+                <div class="feature-icon">🎵</div>
+                <h3>Premium Sound Quality</h3>
+                <p>Experience studio-quality audio with deep bass and crystal-clear highs. Our 40mm drivers deliver immersive sound across all frequencies.</p>
+                <ul class="feature-list">
+                    <li>✓ 40mm neodymium drivers</li>
+                    <li>✓ 20Hz - 20kHz frequency range</li>
+                    <li>✓ High-resolution audio support</li>
+                </ul>
+            </div>
+            
+            <div class="feature-card reveal" data-index="1">
+                <div class="feature-number">02</div>
+                <div class="feature-icon">🔋</div>
+                <h3>Extended Battery Life</h3>
+                <p>Up to 30 hours of continuous playback on a single charge. Fast charging gives you 5 hours of playback in just 10 minutes.</p>
+                <ul class="feature-list">
+                    <li>✓ 30 hours playback time</li>
+                    <li>✓ Fast charging support</li>
+                    <li>✓ USB-C charging port</li>
+                </ul>
+            </div>
+            
+            <div class="feature-card reveal" data-index="2">
+                <div class="feature-number">03</div>
+                <div class="feature-icon">📶</div>
+                <h3>Seamless Connectivity</h3>
+                <p>Bluetooth 5.0 ensures stable connection with extended range. Multipoint pairing lets you connect to two devices simultaneously.</p>
+                <ul class="feature-list">
+                    <li>✓ Bluetooth 5.0 technology</li>
+                    <li>✓ 10m wireless range</li>
+                    <li>✓ Multipoint pairing</li>
+                </ul>
+            </div>
+            
+            <div class="feature-card reveal" data-index="3">
+                <div class="feature-number">04</div>
+                <div class="feature-icon">🎧</div>
+                <h3>Supreme Comfort</h3>
+                <p>Ergonomic design with premium memory foam cushions ensures all-day comfort. Adjustable headband fits all head sizes perfectly.</p>
+                <ul class="feature-list">
+                    <li>✓ Memory foam ear cups</li>
+                    <li>✓ Adjustable headband</li>
+                    <li>✓ Lightweight design (250g)</li>
+                </ul>
+            </div>
+            
+            <div class="feature-card reveal" data-index="4">
+                <div class="feature-number">05</div>
+                <div class="feature-icon">🎤</div>
+                <h3>Active Noise Cancellation</h3>
+                <p>Advanced ANC technology blocks up to 95% of external noise. Ambient mode lets you hear surroundings when needed.</p>
+                <ul class="feature-list">
+                    <li>✓ Hybrid ANC technology</li>
+                    <li>✓ 95% noise reduction</li>
+                    <li>✓ Ambient aware mode</li>
+                </ul>
+            </div>
+            
+            <div class="feature-card reveal" data-index="5">
+                <div class="feature-number">06</div>
+                <div class="feature-icon">💎</div>
+                <h3>Premium Materials</h3>
+                <p>Crafted from high-quality aluminum and genuine leather. Every detail is designed for durability and elegance.</p>
+                <ul class="feature-list">
+                    <li>✓ Aluminum frame</li>
+                    <li>✓ Genuine leather cushions</li>
+                    <li>✓ Scratch-resistant finish</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section with API Images -->
+    <section id="gallery" class="gallery-section">
+        <h2 class="section-title">Gallery</h2>
+        <div class="gallery-container">
+            <div class="gallery-item reveal">
+                <img src="https://images.unsplash.com/photo-1524678606370-a47ad25cb82a?w=400&h=400&fit=crop" alt="Headphones angle 1" loading="lazy">
+                <div class="gallery-overlay">
+                    <p>Premium Build</p>
+                </div>
+            </div>
+            <div class="gallery-item reveal">
+                <img src="https://images.unsplash.com/photo-1487215078519-e21cc028cb29?w=400&h=400&fit=crop" alt="Headphones angle 2" loading="lazy">
+                <div class="gallery-overlay">
+                    <p>Sleek Design</p>
+                </div>
+            </div>
+            <div class="gallery-item reveal">
+                <img src="https://images.unsplash.com/photo-1499083773823-5000fa2b23e4?w=400&h=400&fit=crop" alt="Headphones angle 3" loading="lazy">
+                <div class="gallery-overlay">
+                    <p>Studio Ready</p>
+                </div>
+            </div>
+            <div class="gallery-item reveal">
+                <img src="https://images.unsplash.com/photo-1528148343865-51218c4a13e6?w=400&h=400&fit=crop" alt="Headphones angle 4" loading="lazy">
+                <div class="gallery-overlay">
+                    <p>Professional</p>
+                </div>
+            </div>
+            <div class="gallery-item reveal">
+                <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400&h=400&fit=crop" alt="Headphones angle 5" loading="lazy">
+                <div class="gallery-overlay">
+                    <p>Wireless</p>
+                </div>
+            </div>
+            <div class="gallery-item reveal">
+                <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=400&h=400&fit=crop" alt="Headphones angle 6" loading="lazy">
+                <div class="gallery-overlay">
+                    <p>Comfort</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown Timer Section -->
+    <section id="countdown" class="countdown-section">
+        <h2 class="section-title">Product Launch Countdown</h2>
+        <div class="countdown-timer">
+            <div class="time-unit">
+                <span id="days" class="time-number">00</span>
+                <span class="time-label">Days</span>
+            </div>
+            <div class="time-unit">
+                <span id="hours" class="time-number">00</span>
+                <span class="time-label">Hours</span>
+            </div>
+            <div class="time-unit">
+                <span id="minutes" class="time-number">00</span>
+                <span class="time-label">Minutes</span>
+            </div>
+            <div class="time-unit">
+                <span id="seconds" class="time-number">00</span>
+                <span class="time-label">Seconds</span>
+            </div>
+        </div>
+        <button class="notify-button" onclick="notifyMe()">Notify Me at Launch</button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>SoundWave</h4>
+                <p>Premium audio experience</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#" class="social-icon">📘</a>
+                    <a href="#" class="social-icon">📷</a>
+                    <a href="#" class="social-icon">🐦</a>
+                </div>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2024 SoundWave. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
